@@ -1,0 +1,61 @@
+{
+  "last_scan_time": "2026-03-14T17:26:52.841Z",
+  "sent_urls": [
+    "https://openai.com/index/codex-security-now-in-research-preview",
+    "https://openai.com/index/balyasny-asset-management",
+    "https://claude.com/blog/1m-context-ga",
+    "https://www.canirun.ai/",
+    "https://openai.com/index/reasoning-models-chain-of-thought-controllability",
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-1-flash-lite",
+    "https://digg.com/",
+    "https://openai.com/index/equip-responses-api-computer-environment",
+    "https://openai.com/index/new-ways-to-learn-math-and-science-in-chatgpt",
+    "https://openai.com/index/gpt-5-4-thinking-system-card",
+    "https://openai.com/index/introducing-gpt-5-4",
+    "https://openai.com/index/chatgpt-for-excel",
+    "https://openai.com/index/the-five-ai-value-models-driving-business-reinvention",
+    "https://openai.com/index/gpt-5-3-instant-system-card",
+    "https://openai.com/index/gpt-5-3-instant",
+    "https://deepmind.google/blog/10-years-of-alphago/",
+    "https://unplannedobsolescence.com/blog/xml-cheap-dsl/",
+    "https://openai.com/index/rakuten",
+    "https://openai.com/index/designing-agents-to-resist-prompt-injection",
+    "https://openai.com/index/wayfair",
+    "https://openai.com/index/instruction-hierarchy-challenge",
+    "https://openai.com/index/openai-to-acquire-promptfoo",
+    "https://openai.com/index/descript",
+    "https://openai.com/index/ai-education-opportunity",
+    "https://openai.com/index/introducing-the-adoption-news-channel",
+    "https://openai.com/index/extending-single-minus-amplitudes-to-gravitons",
+    "https://openai.com/index/axios-allison-murphy",
+    "https://openai.com/index/understanding-ai-and-learning-outcomes"
+  ],
+  "scan_history": [
+    {
+      "timestamp": "2026-03-14T17:26:52.841Z",
+      "total_items": 28,
+      "signal_items": 13,
+      "breaking": 1,
+      "notable": 6,
+      "trending": 6,
+      "scanner_stats": {
+        "github": {
+          "items": 0,
+          "error": null
+        },
+        "hackernews": {
+          "items": 4,
+          "error": null
+        },
+        "reddit": {
+          "items": 0,
+          "error": null
+        },
+        "blogs": {
+          "items": 24,
+          "error": null
+        }
+      }
+    }
+  ]
+}

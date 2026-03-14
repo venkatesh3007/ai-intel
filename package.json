@@ -1,0 +1,38 @@
+{
+  "name": "ai-intel-bot",
+  "version": "1.0.0",
+  "description": "AI Intelligence Feed Bot - Monitors AI/dev sources, analyzes with Claude, sends curated summaries to Telegram",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "scan": "node index.js scan",
+    "dry-run": "node index.js scan --dry",
+    "sources": "node index.js sources",
+    "history": "node index.js history"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.24.3",
+    "axios": "^1.6.5",
+    "dotenv": "^16.3.1",
+    "node-html-parser": "^6.1.12",
+    "rss-parser": "^3.13.0",
+    "commander": "^11.1.0",
+    "moment": "^2.30.1"
+  },
+  "keywords": [
+    "ai",
+    "intelligence",
+    "monitoring",
+    "telegram-bot",
+    "claude",
+    "github",
+    "hacker-news",
+    "reddit",
+    "automation"
+  ],
+  "author": "Backend Engineer",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
